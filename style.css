@@ -1,0 +1,178 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #ffffff;
+  color: #333;
+  text-align: center;
+}
+
+/* Navigation */
+nav {
+  background: #ff4da6;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav h1 {
+  font-size: 20px;
+}
+
+.nav-buttons a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.nav-buttons a:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  padding: 50px;
+  background: #ffe6f0;
+  color: #ff4da6;
+}
+
+.hero h2 {
+  font-size: 28px;
+}
+
+/* About Section */
+.about {
+  padding: 40px 20px;
+}
+
+.about-box {
+  background: #fff0f6;
+  border: 2px solid #ff4da6;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about-box img {
+  width: 250px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Join Section */
+.join {
+  padding: 50px;
+}
+
+.join button {
+  background: #ff4da6;
+  color: white;
+  border: none;
+  padding: 18px 50px;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 40px;
+  transition: 0.3s;
+  box-shadow: 0 6px 12px rgba(255,77,166,0.4);
+}
+
+.join button:hover {
+  background: #e60073;
+  transform: scale(1.1);
+}
+
+/* Support Section */
+.support {
+  padding: 40px;
+  background: #ffe6f0;
+}
+
+.support button {
+  background: #ff4da6;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.support button:hover {
+  background: #e60073;
+  transform: scale(1.05);
+}
+
+/* Learn More Section */
+.learn {
+  padding: 40px;
+}
+
+.learn button {
+  background: #ff4da6;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.learn button:hover {
+  background: #e60073;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background: #ff4da6;
+  color: white;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-buttons {
+    margin-top: 10px;
+  }
+
+  .about-box {
+    width: 90%;
+  }
+
+  .about-box img {
+    width: 200px;
+  }
+
+  .join button,
+  .support button,
+  .learn button {
+    width: 80%;
+    max-width: 300px;
+  }
+}
